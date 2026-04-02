@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
 import Dashboard from "./pages/Dashboard";
@@ -16,12 +16,7 @@ type Role = "teacher" | "student" | "parent";
 export default function App() {
   const [role, setRole] = useState<Role>("teacher");
   const [active, setActive] = useState("dashboard");
-  const [darkMode, setDarkMode] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", darkMode);
-  }, [darkMode]);
 
   // Reset to dashboard when role changes
   const handleRoleChange = (newRole: Role) => {
@@ -59,8 +54,6 @@ export default function App() {
       <Navbar
         role={role}
         setRole={handleRoleChange}
-        darkMode={darkMode}
-        setDarkMode={setDarkMode}
         notifCount={3}
         sidebarOpen={sidebarOpen}
         setSidebarOpen={setSidebarOpen}

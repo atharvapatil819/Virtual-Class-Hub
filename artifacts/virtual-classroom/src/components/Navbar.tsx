@@ -1,10 +1,8 @@
-import { Moon, Sun, Bell, GraduationCap, ChevronDown } from "lucide-react";
+import { Bell, GraduationCap, ChevronDown } from "lucide-react";
 
 interface NavbarProps {
   role: "teacher" | "student" | "parent";
   setRole: (r: "teacher" | "student" | "parent") => void;
-  darkMode: boolean;
-  setDarkMode: (v: boolean) => void;
   notifCount: number;
   sidebarOpen: boolean;
   setSidebarOpen: (v: boolean) => void;
@@ -16,7 +14,7 @@ const ROLES = [
   { id: "parent", label: "Parent Observer" },
 ] as const;
 
-export default function Navbar({ role, setRole, darkMode, setDarkMode, notifCount, sidebarOpen, setSidebarOpen }: NavbarProps) {
+export default function Navbar({ role, setRole, notifCount, sidebarOpen, setSidebarOpen }: NavbarProps) {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 h-14 border-b border-border bg-background/80 backdrop-blur-xl">
       <div className="flex items-center h-full px-4 gap-3">
@@ -74,13 +72,6 @@ export default function Navbar({ role, setRole, darkMode, setDarkMode, notifCoun
           )}
         </button>
 
-        {/* Dark Mode Toggle */}
-        <button
-          onClick={() => setDarkMode(!darkMode)}
-          className="p-2 rounded-lg hover:bg-muted transition-colors"
-        >
-          {darkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-        </button>
       </div>
     </header>
   );
