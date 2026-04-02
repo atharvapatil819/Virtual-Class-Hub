@@ -1,0 +1,87 @@
+Build a fully functional, visually stunning Virtual Classroom Management System 
+prototype as a single React JSX file with the following specifications:
+
+---
+
+### 🎨 DESIGN REQUIREMENTS
+- Dark/Light mode toggle with smooth transitions
+- Modern glassmorphism UI with gradient accents (purple-blue-cyan palette)
+- Fully responsive layout (mobile + desktop)
+- Smooth animations and micro-interactions throughout
+- Professional dashboard feel — think Notion + Linear + Vercel combined
+
+---
+
+### 👥 ROLE-BASED VIEWS (Tab/Toggle switcher)
+Build THREE separate role views:
+1. **Teacher/Admin Dashboard**
+2. **Student Dashboard**
+3. **Parent Observer View**
+
+---
+
+### 🚀 UNIQUE & STANDOUT FEATURES
+
+#### 📊 Smart Attendance System
+- Visual seating grid showing who's present/absent
+- One-click mark all, with individual toggles
+- Attendance heatmap calendar (last 30 days per student)
+- Auto-alert badge for students below 75% attendance
+
+#### 🤖 AI Teaching Assistant Panel (UI only, simulated)
+- "Ask AI" button that simulates generating quiz questions from a topic
+- Auto-generates a lesson summary from typed notes
+- Suggests personalized study tips per student based on mock performance data
+
+#### 📝 Live Assignment Tracker
+- Kanban-style board: Assigned → In Progress → Submitted → Graded
+- Drag-and-drop cards (or click-to-move) with student avatars
+- Due date countdown with color urgency (green → yellow → red)
+
+#### 📈 Real-Time Analytics Dashboard
+- Circular progress charts for class average, assignment completion rate
+- Bar chart: Top 5 students by score
+- Line chart: Weekly class engagement trend
+- All charts built with Recharts
+
+#### 🗓️ Smart Schedule & Timetable
+- Interactive weekly timetable grid
+- Color-coded subjects
+- Click a class slot to see: topic, teacher, materials link, attendance status
+
+#### 💬 Announcement & Notice Board
+- Pinned announcements with priority levels (🔴 urgent / 🟡 normal / 🟢 info)
+- Teacher can post new notices via a quick-compose modal
+- Students see a notification badge count
+
+#### 🎯 Gamification Layer
+- Student XP points and level badges (🥉🥈🥇🏆)
+- Leaderboard showing top 5 performers
+- Streak counter for consecutive attendance
+
+#### 📂 Resource Library
+- Grid of uploaded materials (PDFs, videos, links) with subject tags
+- Filter by subject or type
+- Mock upload button with file type icons
+
+---
+
+### 🔧 TECHNICAL REQUIREMENTS
+- Single React JSX file, no external CSS files
+- Use only: React hooks, Recharts, Lucide React, Tailwind CSS utility classes
+- All data must be realistic mock data (10+ students, 5+ subjects)
+- All interactive elements must actually work (state changes, tab switches, modals)
+- No placeholder "coming soon" sections — everything must be functional in UI
+
+---
+
+### 📐 LAYOUT STRUCTURE
+- Top navbar with logo, role switcher, dark mode toggle, notification bell
+- Collapsible left sidebar with nav icons + labels
+- Main content area that changes based on selected sidebar item
+- Right panel (optional): quick stats or upcoming schedule
+
+---
+
+Make it look like a real SaaS product that could be demoed to investors.
+Every click should DO something. Prioritize wow-factor and uniqueness.
